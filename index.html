@@ -1,0 +1,202 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0px;
+            padding:0px;
+
+        }
+body{
+    background-color: rgb(224, 220, 214);
+}
+main{
+    background-color: beige;
+    width:70%;
+    height:78vh;
+    margin: 0px 250px 0px 200px;
+    
+}
+footer{
+    margin-top: 10px;
+    width: 100vw;
+    height:150px;
+    background-color: beige;
+}
+h1{
+    text-align: center;
+}
+h2{
+margin: 10px;
+}
+#start{
+display: flex;
+flex-direction: column;
+}
+.StartSame{
+  display: flex;  
+  justify-content: space-between;
+  border: 1px solid gray;
+  margin: 10px;
+}
+.btsame{
+    margin: 10px;
+    padding: 5px;
+    background-color: rgb(141, 210, 72);
+    border-radius: 10px;
+    border: none;
+    color: rgb(11, 63, 63);
+}
+.end{
+    margin: 10px;
+    padding: 10px;
+    font-size: medium;
+    background-color: rgb(210, 136, 24);
+    border-radius: 10px;
+    font-weight: bolder;
+    border: none;
+}
+#o{
+    margin-left: 900px;
+   
+}
+    </style>
+</head>
+<body>
+    <main>
+ <h1>Online Shooping</h1>
+ <h2>Available Products</h2>
+ <div id="start">
+    <div class="StartSame">
+        <h2>Laptop-Rs-50000</h2>
+    <button class="btsame">Add to Cart</button>
+</div>
+<div class="StartSame">
+        <h2>Phone-Rs-20000</h2>
+    <button class="btsame">Add to Cart</button>
+</div>
+<div class="StartSame">
+        <h2>Laptop-Rs-5000</h2>
+    <button class="btsame">Add to Cart</button>
+</div>
+<div class="StartSame">
+        <h2>Laptop-Rs-5000</h2>
+    <button class="btsame">Add to Cart</button>
+</div>
+ </div>
+
+ <h2>My Cart</h1>
+<div>
+
+</div>
+ <span id="o">Total Amount : Rs, <b>0</b></span> 
+
+ <h2>Actions</h2>
+ <button class="end">Sort By Price</button>
+ <button class="end">Clear cart</button>
+
+</main>
+<footer></footer>
+    <script>
+
+    </script>
+</body>
+</html> -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+
+        body{
+background-color: rgb(166, 166, 142);
+        }
+        h1{
+            text-align: center;
+        }
+        .online-shopping-container{
+            max-width: 800px;
+            background-color:antiquewhite ;
+            margin:10px auto;
+            padding: 10px;
+            box-shadow: 0 4px 8px 0 wheat;
+
+
+        }
+        .product-row{
+display: flex;
+justify-content: space-between;
+border: 1px solid black;
+padding: 10px;
+border-radius: 5px;
+align-items: center;
+margin: 10px 0px;
+
+        }
+        h2{
+            padding: 10px 0px;
+        }
+        button{
+            background-color: blue;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+                        padding: 10px 20px;
+
+        }
+        button:hover{
+                        background-color: rgb(89, 89, 228);
+
+        }
+        #status{
+position: fixed;  
+right: 20px;
+top: 20px;      
+}
+
+#totalprice{
+
+   text-align: right;
+}
+    </style>
+</head>
+<body>
+    <div class="online-shopping-container">
+        <h1>Online Shopping</h1>
+        <h3 id="status"></h4>
+        <h2>Available Products</h2>
+        <div class="products-container">
+
+
+
+    </div>
+    <h2>My Cart</h2>
+    <div class="cart-container">
+<!-- <div id="start" class="product-row">
+<p>laptop-Rs 5000</p>
+<button >Remove</button>       
+</div>  --> 
+
+
+    </div>
+<h2 id="totalprice">Rs.0</h2>
+<h2>Actions</h2>
+<button id="sortdata">Sort</button>
+<button id="cleardata">Clear</button>
+</div>
+<script src="shop.js"></script>
+</body>
+</html>
